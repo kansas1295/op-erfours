@@ -1,0 +1,6 @@
+{
+  "name": "ERFOURS Token Explorer & Sandbox",
+  "description": "An interactive smart-contract simulator, event logger, and AI companion playground for the ERFOURS (ERF) token.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
